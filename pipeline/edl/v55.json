@@ -1,0 +1,404 @@
+{
+ "name": "v55",
+ "src": "v55.mp4",
+ "chunks": "ch55.json",
+ "transcript": "t55.json",
+ "speed": 1.1,
+ "keep": [
+  {
+   "c": 0,
+   "s": 1.45,
+   "text": "Mujhe ek DM aaya tha ki sir, main comment box mein psoriasis nahi likh sakta,"
+  },
+  {
+   "c": 1,
+   "s": 6.94,
+   "e": 9.14,
+   "text": "kyunki agar koi dekh lega"
+  },
+  {
+   "c": 2,
+   "s": 8.82,
+   "text": "toh usko lagega ki mujhe psoriasis hai."
+  },
+  {
+   "c": 3,
+   "e": 17.88,
+   "text": "Sochiye, ek insaan apni bimaari ko kis had tak chhupa raha hai,"
+  },
+  {
+   "c": 4,
+   "s": 17.65,
+   "e": 20.04,
+   "text": "sirf aur sirf kiski wajah se?"
+  },
+  {
+   "c": 5,
+   "s": 19.72,
+   "text": "Sharam ki wajah se."
+  },
+  {
+   "c": 6,
+   "s": 22.71,
+   "text": "Aur ye ek DM nahi hai."
+  },
+  {
+   "c": 7,
+   "s": 24.8,
+   "e": 27.4,
+   "text": "Saikdon DMs aaye mujhe,"
+  },
+  {
+   "c": 8,
+   "s": 27.07,
+   "e": 29.07,
+   "text": "main aap logon ko dikha dunga."
+  },
+  {
+   "c": 9,
+   "s": 29.05,
+   "e": 32.56,
+   "text": "Log chhup chhup ke pooch rahe hain ki sir,"
+  },
+  {
+   "c": 10,
+   "s": 32.14,
+   "e": 34.5,
+   "text": "kya hai ye, psoriasis hai?"
+  },
+  {
+   "c": 11,
+   "s": 34.08,
+   "text": "Kaise theek hoga psoriasis?"
+  },
+  {
+   "c": 12,
+   "s": 39.37,
+   "text": "Main kisi ko bata nahi sakta, ghar waale bolte hain ki gandagi hai."
+  },
+  {
+   "c": 13,
+   "e": 46.45,
+   "text": "Itne saare DMs hain na"
+  },
+  {
+   "c": 14,
+   "s": 46.22,
+   "text": "ki aap log soch nahi sakte ho."
+  },
+  {
+   "c": 15,
+   "s": 54.72,
+   "text": "Ek survey mein 77% psoriasis patients ne bola ki wo apni condition chhupaate hain."
+  },
+  {
+   "c": 16,
+   "text": "Duniya se chhupaate hain, doston se chhupaate hain,"
+  },
+  {
+   "c": 17,
+   "s": 66.99,
+   "text": "family se chhupaate hain,"
+  },
+  {
+   "c": 18,
+   "s": 69.86,
+   "text": "apne bachchon se chhupaate hain."
+  },
+  {
+   "c": 19,
+   "s": 75.48,
+   "e": 78.53,
+   "text": "Ab ye science bahut achhe tareeke se samjhiyega."
+  },
+  {
+   "c": 20,
+   "s": 78.25,
+   "text": "Ek study mein dekha gaya tha ki psoriasis mein depression ka sabse bada reason pata hai kya hai?"
+  },
+  {
+   "c": 21,
+   "s": 87.76,
+   "text": "Ye nahi hai ki bimaari kitni badi hai."
+  },
+  {
+   "c": 22,
+   "s": 93.3,
+   "text": "Ye bhi nahi hai ki patches kitne bade hain."
+  },
+  {
+   "c": 23,
+   "e": 99.97,
+   "text": "Sabse zyada important cheez hai stigma,"
+  },
+  {
+   "c": 24,
+   "s": 99.66,
+   "text": "yaani ki sharam."
+  },
+  {
+   "c": 26,
+   "s": 111.36,
+   "e": 113.24,
+   "text": "Aur ye sabse"
+  },
+  {
+   "c": 27,
+   "s": 112.98,
+   "e": 114.18,
+   "text": "bada"
+  },
+  {
+   "c": 28,
+   "s": 113.85,
+   "e": 115.94,
+   "text": "predictor hai depression ka."
+  },
+  {
+   "c": 29,
+   "s": 115.76,
+   "e": 119.05,
+   "text": "Matlab bimaari itni badi hai hi nahi"
+  },
+  {
+   "c": 30,
+   "s": 118.7,
+   "text": "jitni badi aap logon ne isko bana rakhi hai."
+  },
+  {
+   "c": 31,
+   "s": 127.1,
+   "text": "Aur bimaari aapko itna todti hi nahi hai, jitna logon ka reaction aap logon ko tod deta hai."
+  },
+  {
+   "c": 32,
+   "e": 137.38,
+   "text": "Logon ke"
+  },
+  {
+   "c": 33,
+   "s": 137.0,
+   "text": "taane aap logon ko tod dete hain, logon ki nazrein aap logon ko tod deti hain."
+  },
+  {
+   "c": 34,
+   "text": "Toh ye kya hai?"
+  },
+  {
+   "c": 36,
+   "s": 149.64,
+   "text": "Kaise logon ko define karoge aap log?"
+  },
+  {
+   "c": 37,
+   "s": 152.26,
+   "e": 155.24,
+   "text": "Ye saari cheezein aap logon ke haath mein hai ya nahi?"
+  },
+  {
+   "c": 38,
+   "s": 155.03,
+   "e": 156.96,
+   "text": "Log bolte hain na ki door baitho,"
+  },
+  {
+   "c": 39,
+   "s": 156.76,
+   "e": 157.79,
+   "text": "kahin"
+  },
+  {
+   "c": 40,
+   "s": 157.51,
+   "text": "chhoone se na phail jaaye."
+  },
+  {
+   "c": 42,
+   "s": 160.35,
+   "text": "Aur ek sabse khatarnaak baat bata raha hoon main, ekdum achhe tareeke se samajh jaaoge aap log."
+  },
+  {
+   "c": 43,
+   "text": "Sharam se stress aata hai, stress se cortisol badhta hai, aur immune system jab badhta hai toh flare aur zyada tezi se badh jaata hai."
+  },
+  {
+   "c": 44,
+   "e": 183.53,
+   "text": "Matlab jo sharam aap mehsoos kar rahe ho,"
+  },
+  {
+   "c": 45,
+   "s": 183.17,
+   "e": 187.72,
+   "text": "wo aapki psoriasis ko aur zyada badha raha hai, literally bigaad raha hai."
+  },
+  {
+   "c": 46,
+   "s": 192.92,
+   "text": "Toh main bata raha hoon aap logon ko, sharam sirf emotion nahi hai, sir."
+  },
+  {
+   "c": 47,
+   "text": "Sharam"
+  },
+  {
+   "c": 48,
+   "s": 198.42,
+   "e": 201.34,
+   "text": "ek biological trigger hai aap logon ke liye."
+  },
+  {
+   "c": 49,
+   "s": 201.1,
+   "text": "Meri mummy ke bhi pairon mein psoriasis tha. Tali ekdum phati rehti thi, safed papdi ki tarah utarta rehta tha."
+  },
+  {
+   "c": 50,
+   "e": 211.24,
+   "text": "Rishtedaar aate the toh mummy pair chhupaati thi,"
+  },
+  {
+   "c": 51,
+   "s": 210.98,
+   "e": 212.58,
+   "text": "sandal nahi pehenti thi,"
+  },
+  {
+   "c": 52,
+   "s": 212.4,
+   "text": "mandir mein jaane se pehle joote utaar deti thi."
+  },
+  {
+   "c": 53,
+   "s": 222.92,
+   "e": 225.95,
+   "text": "Log bolte the gandagi hai, cream laga lo,"
+  },
+  {
+   "c": 54,
+   "s": 225.73,
+   "e": 227.47,
+   "text": "chhoone se phail jaayega."
+  },
+  {
+   "c": 56,
+   "s": 229.28,
+   "text": "Mummy ne saalon tak treatment nahi kiya, mujhe tak nahi bataaya. Socho aap."
+  },
+  {
+   "c": 57,
+   "s": 233.94,
+   "e": 237.43,
+   "text": "Jab mujhe ye baat pata chali toh mujhe laga ki yaar,"
+  },
+  {
+   "c": 58,
+   "s": 237.09,
+   "text": "iske baare mein padhte hain,"
+  },
+  {
+   "c": 59,
+   "s": 238.88,
+   "text": "samajhte hain,"
+  },
+  {
+   "c": 60,
+   "s": 240.31,
+   "text": "tab hi toh mummy ko samjha paaunga main."
+  },
+  {
+   "c": 61,
+   "s": 243.74,
+   "text": "Aaj aap logon ke ghar mein bhi koi na koi is cheez se pareshaan hoga, ya aap khud honge is cheez se pareshaan."
+  },
+  {
+   "c": 62,
+   "s": 258.16,
+   "text": "Toh aaj main aap sabse ek baat kehna chahta hoon, aur ye dhyaan se suniyega."
+  },
+  {
+   "c": 63,
+   "e": 266.95,
+   "text": "Psoriasis chhoone se nahi phailta hai."
+  },
+  {
+   "c": 64,
+   "s": 266.53,
+   "e": 270.17,
+   "text": "Ye autoimmune disease hai. Aapki body"
+  },
+  {
+   "c": 65,
+   "s": 269.99,
+   "text": "aapki chamdi pe khud attack kar rahi hai."
+  },
+  {
+   "c": 66,
+   "s": 272.56,
+   "e": 275.57,
+   "text": "Ye koi galti nahi hai aap logon ki."
+  },
+  {
+   "c": 67,
+   "s": 276.15,
+   "e": 278.38,
+   "text": "Aur isme aap log"
+  },
+  {
+   "c": 68,
+   "s": 278.08,
+   "text": "apne aapko dosh dena band kar dijiye, apne genes ko dosh dena band kar dijiye."
+  },
+  {
+   "c": 70,
+   "e": 295.23,
+   "text": "Aur agar aap ye cheez chhupa rahe ho, toh aap apni bimaari ko aur zyada bigaad rahe ho."
+  },
+  {
+   "c": 71,
+   "s": 294.85,
+   "e": 304.17,
+   "text": "Yaani ki jitni zyada sharam karoge aap log, utna zyada stress badhega, aur utna hi zyada flare aata chala jaayega, toh aapka psoriasis badhta chala jaayega."
+  },
+  {
+   "c": 72,
+   "s": 304.05,
+   "text": "Toh pehla step samajhna hai, aur doosra step sharam nahi karna hai."
+  },
+  {
+   "c": 73,
+   "s": 316.38,
+   "e": 320.44,
+   "text": "Agar aap logon ke ghar mein ya aapko bhi psoriasis hai,"
+  },
+  {
+   "c": 74,
+   "s": 320.07,
+   "text": "toh comment box mein ek heart daal dijiye, naam likhne ki bhi zaroorat nahi hai. Aur main aap logon ko bata raha hoon, aap akele nahi ho."
+  },
+  {
+   "c": 75,
+   "s": 327.92,
+   "text": "Mere paas bahut saare logon ki request aayi hui hai."
+  },
+  {
+   "c": 76,
+   "s": 331.08,
+   "e": 333.15,
+   "text": "Mera kaam tha science pahunchana,"
+  },
+  {
+   "c": 77,
+   "s": 332.86,
+   "e": 336.0,
+   "text": "decision aapka. You're watching FitFinfluencer, milte hain"
+  },
+  {
+   "c": 78,
+   "s": 335.77,
+   "text": "next video mein."
+  }
+ ],
+ "lead": 0.06,
+ "tail": 0.1
+}

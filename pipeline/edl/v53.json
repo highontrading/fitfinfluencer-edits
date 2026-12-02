@@ -1,0 +1,214 @@
+{
+ "name": "v53",
+ "src": "v53.mp4",
+ "chunks": "ch53.json",
+ "transcript": "t53.json",
+ "speed": 1.1,
+ "keep": [
+  {
+   "c": 0,
+   "s": 0.32,
+   "e": 4.19,
+   "text": "Aap apni zindagi ka ek tihaai hissa sone mein guzaar dete ho,"
+  },
+  {
+   "c": 1,
+   "s": 3.85,
+   "text": "aur aapko lagta hai ki ye saara ka saara waqt barbaad ho raha hai."
+  },
+  {
+   "c": 3,
+   "s": 13.19,
+   "e": 14.62,
+   "text": "Lekin main"
+  },
+  {
+   "c": 4,
+   "s": 14.35,
+   "text": "agar aapko ye bataaun ki sirf"
+  },
+  {
+   "c": 5,
+   "s": 17.01,
+   "e": 20.48,
+   "text": "ek raat ki kharab sleep se aapke"
+  },
+  {
+   "c": 6,
+   "s": 20.25,
+   "text": "saath kya hoga, aapke dimaag ke saath kya hoga, toh aap logon ka dimaag phat jaayega."
+  },
+  {
+   "c": 7,
+   "text": "Sirf ek raat ki kharab sleep se aap log ek se do saal tak boodhe ho sakte ho."
+  },
+  {
+   "c": 8,
+   "s": 46.57,
+   "e": 48.58,
+   "text": "Aur ye meri baat nahi hai."
+  },
+  {
+   "c": 9,
+   "s": 48.36,
+   "text": "Ye Journal of Neuroscience mein ek study hui thi 134 logon ke upar."
+  },
+  {
+   "c": 12,
+   "s": 70.26,
+   "text": "Aur jab 134 logon ko ek raat sone nahi diya gaya, toh unke brain scans mein"
+  },
+  {
+   "c": 13,
+   "s": 77.07,
+   "text": "dikh raha tha"
+  },
+  {
+   "c": 14,
+   "s": 78.32,
+   "e": 80.97,
+   "text": "ki dimaag physically boodha ho raha hai."
+  },
+  {
+   "c": 15,
+   "s": 83.92,
+   "e": 85.61,
+   "text": "Ab aap sochiye,"
+  },
+  {
+   "c": 16,
+   "e": 90.42,
+   "text": "aaj jo har raat aap 5-6 ghante so karke uth jaate ho,"
+  },
+  {
+   "c": 17,
+   "e": 97.63,
+   "text": "productive banane ke chakkar mein"
+  },
+  {
+   "c": 18,
+   "s": 97.31,
+   "e": 99.37,
+   "text": "aur zyada ageing"
+  },
+  {
+   "c": 19,
+   "s": 99.17,
+   "text": "kar rahe ho apne dimaag ki."
+  },
+  {
+   "c": 20,
+   "s": 106.56,
+   "e": 109.93,
+   "text": "Aur ye sirf aapke dimaag ki baat nahi ho rahi hai."
+  },
+  {
+   "c": 21,
+   "s": 109.52,
+   "text": "Ek aur study thi, sattaais"
+  },
+  {
+   "c": 22,
+   "s": 111.17,
+   "text": "hazaar logon se bhi zyada ke upar."
+  },
+  {
+   "c": 23,
+   "e": 127.42,
+   "text": "Jitni kharab aapki neend hai, utna zyada aapka brain age gap"
+  },
+  {
+   "c": 24,
+   "s": 127.16,
+   "text": "badh raha hai."
+  },
+  {
+   "c": 25,
+   "e": 137.85,
+   "text": "Matlab aapki umar 30 hai, magar aapka dimaag 38 ka ho sakta hai."
+  },
+  {
+   "c": 37,
+   "e": 187.99,
+   "text": "Ek OHSU ki research kehti hai ki smoking ke baad"
+  },
+  {
+   "c": 38,
+   "text": "kharab neend sabse bada reason hai aap logon ke early death ka."
+  },
+  {
+   "c": 45,
+   "e": 206.92,
+   "text": "Aap jab gym jaate ho,"
+  },
+  {
+   "c": 46,
+   "s": 206.69,
+   "e": 209.27,
+   "text": "toh aapki recovery sleep karti hai."
+  },
+  {
+   "c": 47,
+   "s": 208.98,
+   "text": "Aap jo padhai karte ho, toh aapki memory sleep banaati hai. Aap jab focus chaahte ho, toh wo bhi sleep ke through recharge hota hai."
+  },
+  {
+   "c": 48,
+   "text": "Aap apni zindagi mein longevity chaahte ho, toh wo bhi sleep ke bina possible nahi hai. Matlab ki sleep barbaadi nahi hai."
+  },
+  {
+   "c": 49,
+   "e": 231.58,
+   "text": "Sleep aap logon ki investment hai."
+  },
+  {
+   "c": 50,
+   "s": 231.26,
+   "e": 240.8,
+   "text": "Aapke dimaag ki investment hai, aapki body ki investment hai, aapki zindagi mein sabse badi investment sleep hai. Isliye toh sona zaroori hai."
+  },
+  {
+   "c": 51,
+   "s": 240.81,
+   "text": "Isliye toh neend aati hai aap logon ko."
+  },
+  {
+   "c": 54,
+   "e": 253.6,
+   "text": "Toh is series mein main aapko bataaunga ki sleep kaise kaam karta hai,"
+  },
+  {
+   "c": 55,
+   "s": 253.32,
+   "e": 260.08,
+   "text": "kya bigadta hai toh aapki neend aur zyada kharab ho jaati hai, kya aap log isme fix kar sakte ho."
+  },
+  {
+   "c": 57,
+   "s": 260.86,
+   "text": "Reel ko ekdum achhe tareeke se save kar lo, follow kar lo, apne ghar mein saare logon ko bhej do, kyunki ye series aap logon ki zindagi badal sakti hai."
+  },
+  {
+   "c": 58,
+   "s": 278.39,
+   "text": "Aur sleep ka jo science hai, wo mere health protocol mein number one pe hai."
+  },
+  {
+   "c": 62,
+   "e": 303.42,
+   "text": "Toh agar aap logon ko bhi sleep ki problem hai, toh science samajhna bahut zyada zaroori hai."
+  },
+  {
+   "c": 63,
+   "s": 303.03,
+   "text": "Toh mera kaam hai science pahunchana, decision aapka hai. You're watching FitFinfluencer, milte hain"
+  },
+  {
+   "c": 64,
+   "s": 307.34,
+   "text": "next video mein."
+  }
+ ],
+ "lead": 0.06,
+ "tail": 0.1
+}
