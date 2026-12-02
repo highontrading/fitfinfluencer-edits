@@ -1,0 +1,378 @@
+{
+ "name": "v57",
+ "src": "v57.mp4",
+ "chunks": "ch57.json",
+ "transcript": "t57.json",
+ "speed": 1.1,
+ "keep": [
+  {
+   "c": 0,
+   "text": "Sirf ek cheez agar aap logon ne sudhaar li na,"
+  },
+  {
+   "c": 1,
+   "s": 3.12,
+   "text": "toh aap logon ka bhi psoriasis theek ho sakta hai."
+  },
+  {
+   "c": 2,
+   "text": "Lekin"
+  },
+  {
+   "c": 3,
+   "s": 6.8,
+   "text": "pehle ye samajhna zaroori hai ki psoriasis badhta kaise hai, ghatta kaise hai, kyunki jab tak aap log ye cheez samjhoge nahi, tab tak aap log control hi nahi kar paaoge."
+  },
+  {
+   "c": 4,
+   "e": 27.33,
+   "text": "Normal skin mein chamdi ke neeche skin cells bante hain, dheere dheere upar aate hain, aur phir"
+  },
+  {
+   "c": 5,
+   "s": 27.09,
+   "e": 29.02,
+   "text": "ye pakte,"
+  },
+  {
+   "c": 6,
+   "s": 28.74,
+   "e": 32.0,
+   "text": "pak pak ke jo sabse upar waali jo skin ki layer hoti hai na,"
+  },
+  {
+   "c": 7,
+   "s": 31.72,
+   "e": 33.46,
+   "text": "wo jo dikh rahi hai ye aapko,"
+  },
+  {
+   "c": 8,
+   "s": 33.15,
+   "e": 36.45,
+   "text": "wo 28 din mein banti hai basal layer se,"
+  },
+  {
+   "c": 9,
+   "s": 36.05,
+   "text": "sabse upar waali skin."
+  },
+  {
+   "c": 10,
+   "s": 37.62,
+   "e": 38.69,
+   "text": "Theek."
+  },
+  {
+   "c": 11,
+   "e": 41.92,
+   "s": 38.28,
+   "text": "Ab ye naturally dheere dheere dheere dheere 28 din mein girti rehti hai,"
+  },
+  {
+   "c": 13,
+   "e": 47.84,
+   "text": "purani jo cells rehti hain wo dheere dheere dheere skin ke"
+  },
+  {
+   "c": 14,
+   "s": 47.57,
+   "e": 49.59,
+   "text": "upar waali cells tak"
+  },
+  {
+   "c": 15,
+   "s": 49.32,
+   "text": "pakke aati rehti hain, aur ye smooth cycle hai."
+  },
+  {
+   "c": 16,
+   "s": 52.33,
+   "text": "Psoriasis mein ye cycle teen se chaar din ki ho jaati hai, paanch din ki ho jaati hai."
+  },
+  {
+   "c": 17,
+   "e": 72.62,
+   "text": "Cells itni tezi se banna shuru ho jaate hain ki pakne ka time hi nahi milta hai, kachche reh jaate hain, aur wo kachche cells jo hote hain wo aapki safed papdi"
+  },
+  {
+   "c": 18,
+   "s": 72.2,
+   "text": "dikhte hain, wo laal patches hote hain,"
+  },
+  {
+   "c": 19,
+   "s": 74.96,
+   "text": "wo thick dry chamdi hoti hai."
+  },
+  {
+   "c": 22,
+   "s": 91.67,
+   "text": "Ab ye tezi hamesha ek jaisi rehti nahi hai, kabhi zyaada ho jaati hai, kabhi kam ho jaati hai, kabhi flare zyaada"
+  },
+  {
+   "c": 23,
+   "s": 97.54,
+   "e": 98.73,
+   "text": "aur kabhi"
+  },
+  {
+   "c": 24,
+   "s": 98.33,
+   "text": "kam."
+  },
+  {
+   "c": 33,
+   "text": "Isko kehte hain flare aur remission."
+  },
+  {
+   "c": 36,
+   "e": 144.97,
+   "text": "Flare, yaani ki bimaari jab bhadakti hai, patches bade hote hain, naye patches aate hain, toh aapko khujli badh jaati hai."
+  },
+  {
+   "c": 37,
+   "e": 146.46,
+   "s": 144.6,
+   "text": "Toh ye flare ki wajah se ho raha hai."
+  },
+  {
+   "c": 38,
+   "e": 150.92,
+   "text": "Remission kab hota hai? Jab"
+  },
+  {
+   "c": 39,
+   "s": 150.62,
+   "e": 155.26,
+   "text": "sab shaant hota hai, patches fade hote rehte hain, skin better lagne lagti hai,"
+  },
+  {
+   "c": 40,
+   "s": 155.01,
+   "text": "toh ye remission mein aa jaata hai."
+  },
+  {
+   "c": 41,
+   "text": "Ab sawaal ye hai ki flare aata kyun hai?"
+  },
+  {
+   "c": 42,
+   "s": 177.96,
+   "text": "Aur answer main batata hoon iska."
+  },
+  {
+   "c": 43,
+   "e": 184.18,
+   "text": "Triggers. Aur sabse bade triggers aapke haath mein hain."
+  },
+  {
+   "c": 44,
+   "s": 188.84,
+   "e": 193.39,
+   "text": "Chaar trigger bata raha hoon, ekdum achhe tareeke se dhyaan se isko samajh lijiyega."
+  },
+  {
+   "c": 45,
+   "s": 193.21,
+   "text": "Number one: stress. Stress agar aap logon ko zyaada hai toh cortisol badhta hai, immune system ko aur zyaada bigaad deta hai stress. Aur jab immune system bigadta hai na, toh T-cells aapke overreactive ho jaate hain,"
+  },
+  {
+   "c": 46,
+   "s": 206.4,
+   "e": 207.71,
+   "text": "aur"
+  },
+  {
+   "c": 47,
+   "s": 207.41,
+   "text": "flare aur zyaada badh jaata hai. Aur ye stress, flare, stress, flare ka loop ban jaata hai, iski wajah se aap logon ka psoriasis jaata hi nahi hai kai-kai saalon tak."
+  },
+  {
+   "c": 48,
+   "e": 224.51,
+   "s": 219.67,
+   "text": "Number two: khaana. Sugar, refined oil, maida, fried food."
+  },
+  {
+   "c": 50,
+   "e": 232.55,
+   "text": "Ye sab inflammatory cytokines ko badhaate hain,"
+  },
+  {
+   "c": 51,
+   "s": 232.19,
+   "text": "wahi cytokines jo chamdi par attack karte hain."
+  },
+  {
+   "c": 55,
+   "e": 254.9,
+   "text": "Number three: infection, especially gale ka infection, yaani ki strep throat."
+  },
+  {
+   "c": 57,
+   "e": 265.31,
+   "text": "Bacteria ka protein chamdi ke protein jaisa dikhta hai."
+  },
+  {
+   "c": 60,
+   "s": 285.34,
+   "e": 289.53,
+   "text": "Immune system aapka confuse ho jaata hai, chamdi par attack karne lagta hai."
+  },
+  {
+   "c": 61,
+   "s": 289.18,
+   "text": "Aur isi ko kehte hain molecular mimicry."
+  },
+  {
+   "c": 62,
+   "s": 294.28,
+   "text": "Number four:"
+  },
+  {
+   "c": 63,
+   "s": 295.59,
+   "e": 305.24,
+   "text": "skin damage hone lagti hai. Koi chot lagi hai, scratch aaya hai, cut hua hai, sunburn hua hai, aur ye saari cheezein psoriasis ko aur zyaada badha deti hain,"
+  },
+  {
+   "c": 64,
+   "s": 305.0,
+   "text": "kyunki isko kehte hain Koebner effect."
+  },
+  {
+   "c": 69,
+   "s": 326.48,
+   "e": 328.4,
+   "text": "Ab remission kaise aata hai?"
+  },
+  {
+   "c": 70,
+   "s": 328.2,
+   "e": 331.63,
+   "text": "Jab aap trigger kam karte ho toh remission aa jaata hai. Jaise,"
+  },
+  {
+   "c": 71,
+   "s": 331.24,
+   "text": "stress manage karne lagte ho, khaana sudhaar lete ho,"
+  },
+  {
+   "c": 72,
+   "s": 334.22,
+   "e": 337.94,
+   "text": "gut health sudhaar lete ho, immune system shaant ho jaata hai,"
+  },
+  {
+   "c": 73,
+   "s": 337.62,
+   "e": 339.77,
+   "text": "toh aap logon ko"
+  },
+  {
+   "c": 74,
+   "s": 339.42,
+   "e": 341.69,
+   "text": "aaraam milna shuru ho jaata hai."
+  },
+  {
+   "c": 76,
+   "text": "T-cells kam active hote hain, cytokines girti hain, skin cells wapas 28 din ka cycle pakadne lagti hain,"
+  },
+  {
+   "c": 77,
+   "e": 356.35,
+   "text": "aur dheere dheere patches fade hone lagte hain."
+  },
+  {
+   "c": 83,
+   "s": 370.98,
+   "e": 372.99,
+   "text": "Meri mummy ke saath bhi yahi hua tha."
+  },
+  {
+   "c": 84,
+   "s": 372.81,
+   "e": 374.65,
+   "text": "Jab humne trigger samjha,"
+  },
+  {
+   "c": 85,
+   "s": 374.22,
+   "e": 379.57,
+   "text": "tab samajh mein aaya ki khaana badalna chahiye, stress badalna chahiye. Manage kiya saari cheezein,"
+  },
+  {
+   "c": 86,
+   "s": 379.3,
+   "e": 382.06,
+   "text": "poora treatment liya achhe tareeke se,"
+  },
+  {
+   "c": 87,
+   "s": 381.95,
+   "text": "toh remission aaya."
+  },
+  {
+   "c": 88,
+   "s": 384.28,
+   "e": 388.27,
+   "text": "Cure nahi bol raha hoon main, lekin control bol raha hoon. Real control."
+  },
+  {
+   "c": 89,
+   "s": 387.97,
+   "text": "Aur ye possible hai."
+  },
+  {
+   "c": 92,
+   "text": "Psoriasis ek cycle hai, aur har cycle mein aapke haath mein hai ki kitna flare aayega, kitna"
+  },
+  {
+   "c": 93,
+   "s": 412.4,
+   "text": "flare jaayega, yaani ki remission hoga."
+  },
+  {
+   "c": 94,
+   "s": 414.83,
+   "text": "Theek?"
+  },
+  {
+   "c": 103,
+   "e": 442.86,
+   "text": "Is video ko save kar lijiye aur share kariye un logon ke saath jinko"
+  },
+  {
+   "c": 104,
+   "s": 442.47,
+   "text": "iski sakht zaroorat hai."
+  },
+  {
+   "c": 105,
+   "s": 452.6,
+   "e": 455.78,
+   "text": "Aur jab jab in saare logon ko flare aaye,"
+  },
+  {
+   "c": 106,
+   "s": 455.58,
+   "e": 460.29,
+   "text": "toh wapas is video ko dekhiye taaki aap logon ko samajh aaye ki kis tareeke se isko control karna hai."
+  },
+  {
+   "c": 107,
+   "s": 460.03,
+   "e": 464.34,
+   "text": "Mera kaam tha science pahunchaana, decision aapka hai. You are watching Fit Finfluencer, milte hain"
+  },
+  {
+   "c": 108,
+   "s": 464.12,
+   "text": "next video mein."
+  }
+ ],
+ "lead": 0.06,
+ "tail": 0.1
+}

@@ -76,3 +76,50 @@ def hypnogram(t, w=900, head='ONE NIGHT OF SLEEP', t_n3=None, t_rem=None, t_late
     if t_late: b += f'<rect x="{X0}" y="{Y0-30}" width="{X(4)-X0:.0f}" height="{Y(4)-Y0+60}" fill="rgba(8,9,12,.78)" data-t="{t_late:.2f}" data-a="fade"/>' + txt(X(2), Y(2), 'SLEPT LATE', t_late + 0.2, 44, WHITE)
     if t_early: b += f'<rect x="{X(4)}" y="{Y0-30}" width="{X1-X(4):.0f}" height="{Y(4)-Y0+60}" fill="rgba(8,9,12,.78)" data-t="{t_early:.2f}" data-a="fade"/>' + txt(X(6), Y(2), 'WOKE EARLY', t_early + 0.2, 44, WHITE)
     return svg(w, yb + 80, b)
+
+def skin_cycle(t, t_psor, w=900, t_note=None, step_n=0.45, t_count=None):
+    """Skin cross-sections side by side: normal turnover (cells rise and flatten over ~28 days) vs psoriasis
+    (cells rush up in 3-5 days, pile up unripe and thick)."""
+    b = title(w, 'The skin cell cycle', t)
+    def panel(x0, pw, rows, gap, t0, step, ripe, col_lo, col_hi, label, lab_col):
+        s = txt(x0 + pw / 2, 130, label, t0, 44, lab_col, style=HEAD)
+        s += f'<rect x="{x0}" y="160" width="{pw}" height="560" rx="26" fill="rgba(255,255,255,.04)" stroke="rgba(255,255,255,.14)" stroke-width="3" data-t="{t0:.2f}" data-a="fade"/>'
+        s += f'<line x1="{x0+16}" y1="700" x2="{x0+pw-16}" y2="700" stroke="{lab_col}" stroke-width="5" stroke-linecap="round" data-t="{t0+0.1:.2f}" data-a="draw"/>'
+        for i in range(rows):
+            y = 676 - i * gap; f = i / max(rows - 1, 1)
+            n = 5 if ripe else 6
+            cw = (pw - 40) / n
+            rx = cw * 0.42; ry = (cw * 0.38) * (1 - 0.7 * f) if ripe else cw * 0.34
+            col = col_hi if f > 0.5 else col_lo
+            ti = t0 + 0.3 + i * step
+            for j in range(n - (i % 2)):
+                cx = x0 + 20 + cw * (j + 0.5) + (cw * 0.5 if i % 2 else 0)
+                s += f'<ellipse cx="{cx:.0f}" cy="{y:.0f}" rx="{rx:.0f}" ry="{max(ry, 7):.0f}" fill="{col}" fill-opacity="{0.85 - 0.35 * f if ripe else 0.85:.2f}" data-t="{ti + j * 0.03:.2f}" data-a="pop" data-d="0.35"/>'
+        return s
+    b += panel(30, 400, 6, 88, t, step_n, True, '#E79AB0', '#F3DCC4', 'NORMAL', GREEN)
+    b += f'<text x="230" y="800" text-anchor="middle" font-size="76" fill="{GREEN}" style="{HEAD}" data-t="{(t_count or t + 0.3):.2f}" data-a="count" data-from="0" data-to="28" data-u=" DAYS" data-d="2.6">0 DAYS</text>'
+    b += panel(470, 400, 11, 48, t_psor, 0.09, False, '#FF4D5E', '#FF8A7A', 'PSORIASIS', RED)
+    b += txt(670, 800, '3-5 DAYS', t_psor + 0.9, 76, RED, a='pop')
+    if t_note: b += txt(w / 2, 870, 'Unripe cells pile up: thick, red, scaly patches', t_note, 34, WHITE, style=FONT, weight=600)
+    return svg(w, 900, b)
+
+def flare_wave(t, w=900, head='THE PSORIASIS CYCLE', t_flare=None, t_rem=None, t_you=None):
+    """Disease activity over time: peaks = flares (red), troughs = remission (green)."""
+    b = title(w, head, t)
+    pts = [(40, 600), (130, 520), (200, 260), (270, 520), (360, 640), (450, 560), (530, 200), (610, 500), (700, 650), (790, 560), (860, 380)]
+    d = f'M {pts[0][0]} {pts[0][1]}'
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]): d += f' C {x0 + (x1-x0)/2} {y0} {x0 + (x1-x0)/2} {y1} {x1} {y1}'
+    b += f'<line x1="40" y1="770" x2="{w-40}" y2="770" stroke="rgba(255,255,255,.25)" stroke-width="3" data-t="{t:.2f}" data-a="draw"/>'
+    b += txt(w - 40, 812, 'TIME', t + 0.2, 30, MUTED, anchor='end', style=FONT, weight=600)
+    b += txt(40, 150, 'DISEASE ACTIVITY', t + 0.2, 30, MUTED, anchor='start', style=FONT, weight=600)
+    b += f'<path d="{d}" fill="none" stroke="{GOLD}" stroke-width="9" stroke-linecap="round" data-t="{t+0.2:.2f}" data-a="draw" data-d="2.2"/>'
+    if t_flare:
+        for x, y in ((200, 260), (530, 200)):
+            b += f'<circle cx="{x}" cy="{y}" r="20" fill="{RED}" data-t="{t_flare:.2f}" data-a="pop"/>'
+            b += txt(x, y - 42, 'FLARE', t_flare + 0.1, 46, RED, a='pop')
+    if t_rem:
+        for x, y in ((360, 640), (700, 650)):
+            b += f'<circle cx="{x}" cy="{y}" r="20" fill="{GREEN}" data-t="{t_rem:.2f}" data-a="pop"/>'
+            b += txt(x, y + 72, 'REMISSION', t_rem + 0.1, 40, GREEN, a='pop')
+    if t_you: b += txt(w / 2, 860, 'YOUR TRIGGERS DECIDE THE PEAKS', t_you, 40, WHITE, a='pop')
+    return svg(w, 880, b)
