@@ -1,0 +1,359 @@
+{
+ "name": "v59",
+ "src": "v59.mp4",
+ "chunks": "ch59.json",
+ "transcript": "t59.json",
+ "speed": 1.1,
+ "keep": [
+  {
+   "c": 0,
+   "e": 5.43,
+   "text": "Agar aap logon ko bhi psoriasis hai toh hazaaron log aap logon ko cure bech denge."
+  },
+  {
+   "c": 1,
+   "s": 5.06,
+   "e": 7.04,
+   "text": "Koi kahega cream laga lo,"
+  },
+  {
+   "c": 2,
+   "s": 6.74,
+   "e": 12.09,
+   "text": "toh saat din mein theek ho jaayega. Koi kahega powder laga lo ya powder pee lo, toh lifetime sahi ho jaayega,"
+  },
+  {
+   "c": 3,
+   "s": 11.81,
+   "text": "cure mil jaayega aap logon ko lifetime."
+  },
+  {
+   "c": 4,
+   "e": 16.48,
+   "text": "Aur"
+  },
+  {
+   "c": 5,
+   "s": 16.08,
+   "text": "gaon mein toh had ho jaati hai. Log kahenge ki in baba ke paas chale jaao, haath rakh denge aise aur sahi ho jaayega aapka psoriasis."
+  },
+  {
+   "c": 6,
+   "s": 24.12,
+   "text": "Main aaj is"
+  },
+  {
+   "c": 7,
+   "s": 25.71,
+   "e": 30.21,
+   "text": "video mein aap logon ko sach batata hoon ki kya kaam karta hai aur kya kaam nahi karta hai."
+  },
+  {
+   "c": 9,
+   "text": "Myth number one: psoriasis permanently cure ho jaata hai. Ye sabse bada myth hai."
+  },
+  {
+   "c": 10,
+   "s": 40.86,
+   "text": "Nahi hota hai bhai."
+  },
+  {
+   "c": 12,
+   "s": 46.8,
+   "e": 49.23,
+   "text": "Abhi tak kisi bhi science ke paas"
+  },
+  {
+   "c": 13,
+   "s": 48.95,
+   "text": "permanent cure hai hi nahi,"
+  },
+  {
+   "c": 14,
+   "s": 51.12,
+   "text": "toh aap logon ko kaise mil jaayega permanent cure?"
+  },
+  {
+   "c": 15,
+   "text": "Psoriasis autoimmune disease hai, aapke genes mein likha hua hai."
+  },
+  {
+   "c": 16,
+   "s": 61.15,
+   "e": 62.02,
+   "text": "Aur"
+  },
+  {
+   "c": 17,
+   "s": 61.72,
+   "text": "manage hota hai."
+  },
+  {
+   "c": 19,
+   "s": 67.62,
+   "e": 69.83,
+   "text": "Remission aata hai,"
+  },
+  {
+   "c": 20,
+   "s": 70.72,
+   "text": "matlab patches gaayab ho sakte hain, lekin permanent cure nahi ho sakta hai."
+  },
+  {
+   "c": 23,
+   "s": 89.54,
+   "e": 92.55,
+   "text": "Aur ye promise jo bhi kar raha na aap logon ko,"
+  },
+  {
+   "c": 24,
+   "s": 92.23,
+   "text": "wo aapka paisa chahta hai, aapki health nahi chahta hai."
+  },
+  {
+   "c": 25,
+   "e": 104.38,
+   "text": "Myth number two: bas cream laga lo, theek ho jaayega, bhai saab."
+  },
+  {
+   "c": 26,
+   "s": 103.97,
+   "e": 105.6,
+   "text": "Kitna aasaan kaam hai."
+  },
+  {
+   "c": 27,
+   "e": 109.57,
+   "text": "Psoriasis bahar se cream lagaane ki bimaari hai hi nahi,"
+  },
+  {
+   "c": 28,
+   "s": 109.32,
+   "text": "toh kaise theek ho jaayega cream lagaane se?"
+  },
+  {
+   "c": 29,
+   "s": 112.66,
+   "text": "Ye andar se immune system ke saath jo khilwaad ho rakha hai, uski wajah se aaya hua hai."
+  },
+  {
+   "c": 31,
+   "text": "Cream aapke symptoms manage kar sakti hai, redness, dryness, lekin"
+  },
+  {
+   "c": 32,
+   "s": 127.78,
+   "text": "root cause tak cream pahunch na paati hai, chhoo tak na paati hai usko."
+  },
+  {
+   "c": 35,
+   "s": 147.66,
+   "text": "Ye aise hai ki jaise ghar mein aapke aag lagi hui aur aap bahar se paint karwa rahe ho."
+  },
+  {
+   "c": 38,
+   "s": 159.57,
+   "e": 163.23,
+   "text": "Myth number three: sirf diet se theek ho jaayega,"
+  },
+  {
+   "c": 39,
+   "text": "doctor ki toh zaroorat nahi hai."
+  },
+  {
+   "c": 40,
+   "s": 166.52,
+   "text": "Galat, bhai saab."
+  },
+  {
+   "c": 41,
+   "s": 167.97,
+   "text": "Diet bahut had tak important hai. Main khud batata hoon ki 52% logon ke andar"
+  },
+  {
+   "c": 42,
+   "s": 174.41,
+   "e": 176.58,
+   "text": "diet ki wajah se"
+  },
+  {
+   "c": 43,
+   "s": 176.2,
+   "e": 177.96,
+   "text": "sudhaar aaya hua."
+  },
+  {
+   "c": 45,
+   "text": "Lekin moderate to severe psoriasis mein"
+  },
+  {
+   "c": 46,
+   "s": 189.04,
+   "e": 191.35,
+   "text": "ye possible nahi hai."
+  },
+  {
+   "c": 47,
+   "s": 193.07,
+   "e": 198.18,
+   "text": "Aaj ke time pe IL-17, IL-23 inhibitors hain."
+  },
+  {
+   "c": 48,
+   "s": 200.27,
+   "e": 207.24,
+   "text": "Ye exact immune pathway ko target karte hain. 2025 ka ek data kehta hai ki sabse effective hain"
+  },
+  {
+   "c": 49,
+   "s": 206.97,
+   "text": "IL-17, IL-23 inhibitors."
+  },
+  {
+   "c": 50,
+   "s": 209.89,
+   "text": "Main maan ke chal raha hoon, but phir bhi"
+  },
+  {
+   "c": 51,
+   "s": 212.46,
+   "e": 214.48,
+   "text": "inko block karte hain,"
+  },
+  {
+   "c": 52,
+   "s": 214.27,
+   "text": "theek nahi karte hain."
+  },
+  {
+   "c": 53,
+   "s": 222.52,
+   "e": 228.76,
+   "text": "Myth number four, aur ye sabse zyaada important hai, jo sabko lagta hai, har doosre aadmi ko lagta hai ki ye"
+  },
+  {
+   "c": 54,
+   "e": 230.98,
+   "text": "chhoone se phailta hai."
+  },
+  {
+   "c": 55,
+   "s": 234.87,
+   "text": "Ye sabse khatarnaak myth hai. Jisko hua rehta hai na,"
+  },
+  {
+   "c": 56,
+   "s": 238.41,
+   "e": 243.32,
+   "text": "wo bechaara itni sharam se mar raha hai wo daily daily,"
+  },
+  {
+   "c": 57,
+   "text": "sirf is myth ki wajah se."
+  },
+  {
+   "c": 58,
+   "s": 247.9,
+   "e": 251.63,
+   "text": "Is myth ne logon ko isolate kar diya hai, logon"
+  },
+  {
+   "c": 59,
+   "s": 251.27,
+   "e": 254.1,
+   "text": "ko itni sharam mein daal diya hai ki log"
+  },
+  {
+   "c": 60,
+   "e": 255.73,
+   "text": "milna nahi chahte hain logon se."
+  },
+  {
+   "c": 61,
+   "text": "Psoriasis autoimmune hai. Ye aapki apni body aapki apni chamdi par attack kar raha hai. Chhoone se nahi phail sakta hai,"
+  },
+  {
+   "c": 62,
+   "s": 268.03,
+   "text": "saath mein khaane se nahi phail sakta hai, paas baithne se nahi phail sakta hai, bhai."
+  },
+  {
+   "c": 67,
+   "s": 292.51,
+   "text": "Meri mummy ne bhi saalon se cure try kiya hai, ki haan bhai aaj theek ho jaayega, kal theek ho jaayega. Mummy ko ek doctor ne toh injection laga di psoriasis waali jagah pe."
+  },
+  {
+   "c": 68,
+   "s": 303.23,
+   "text": "Ab hum logon ko lagta tha ki doctor laga raha hai, doctor kar raha toh saari cheezein sahi kar raha hoga. Magar aisa nahi hai."
+  },
+  {
+   "c": 69,
+   "s": 310.25,
+   "text": "Jab samajh mein aayi"
+  },
+  {
+   "c": 70,
+   "s": 311.85,
+   "text": "toh aisa laga ki yaar hum log bewakoof hain ki hum log nahi samajh paate hain ki kya kya kya karna hai, kya kya kya nahi karna hai."
+  },
+  {
+   "c": 71,
+   "s": 317.79,
+   "text": "Thodi si padhaai aap logon ko aware kar deti hai."
+  },
+  {
+   "c": 72,
+   "text": "Jab padhaai ki toh samajh mein aaya ki bhai saab ye kuch triggers hain, kuch pathway hain, jab sahi tareeke se kaam karta hai toh control bhi ho jaata hai."
+  },
+  {
+   "c": 74,
+   "s": 340.65,
+   "text": "Ye saari cheezein karte karte mummy ki haalat aaj better hai."
+  },
+  {
+   "c": 75,
+   "s": 344.29,
+   "e": 348.28,
+   "text": "Main maan raha hoon, perfect nahi, ekdum poora ka poora saaf nahi hua hai skin,"
+  },
+  {
+   "c": 78,
+   "s": 354.84,
+   "e": 358.72,
+   "text": "but lekin 80% se zyaada sudhaar aa chuka hai."
+  },
+  {
+   "c": 79,
+   "s": 359.35,
+   "text": "Aur better hi bahut badi baat hai mere liye."
+  },
+  {
+   "c": 80,
+   "text": "Chhe saal se mummy ko psoriasis tha."
+  },
+  {
+   "c": 81,
+   "s": 372.03,
+   "text": "Toh main aap logon ko bata raha hoon, kisi ke bhi jhoothe cure mein mat phasiye. Samajhiye,"
+  },
+  {
+   "c": 82,
+   "s": 377.88,
+   "text": "sahi kaam kariye."
+  },
+  {
+   "c": 83,
+   "s": 380.43,
+   "e": 383.72,
+   "text": "Mera kaam tha science pahunchaana, decision aapka hai."
+  },
+  {
+   "c": 84,
+   "s": 383.52,
+   "text": "You are watching Fit Finfluencer, milte hain next video mein."
+  }
+ ],
+ "lead": 0.06,
+ "tail": 0.1
+}

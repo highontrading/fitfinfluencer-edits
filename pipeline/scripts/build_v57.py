@@ -18,11 +18,11 @@ anim(k0, k1, RS.skin_cycle(k0 + 0.1, T('psoriasis', T('smooth')) - 0.1, step_n=1
 f0 = T('ab', T('thick')) - 0.08; f1 = T('ab', T('remission', T('khujli'))) - 0.08
 S.card(f0, f1)
 anim(f0, f1, RS.flare_wave(f0 + 0.1, t_flare=T('flare') - 0.1, t_rem=T('remission') - 0.1), y=120)
-K(T('ab', T('remission', T('khujli'))) - 0.03, T('aur', T('answer')) - 0.05, ['SO WHY DO', '*FLARES* HAPPEN?'], x=540, y=300, sizes=[96, 130], anim='slam', stagger=1.0)
-K(T('aur', T('answer')) - 0.03, T('triggers') - 0.05, ['THE ANSWER:'], x=540, y=330, sizes=[120], anim='rise')
-Bh(T('triggers') - 0.05, T('chaar') - 0.05, 'TRIGGERS', size=230, color=R)
-K(T('aur', T('triggers')) - 0.03, T('chaar') - 0.05, ['THE BIGGEST ONES ARE', '*IN YOUR HANDS*'], x=540, y=1180, sizes=[60, 90], anim='rise', stagger=0.6)
-K(T('chaar') - 0.03, T('number') - 0.05, ['4 TRIGGERS.', 'PAY *ATTENTION*'], x=540, y=300, sizes=[120, 100], anim='slam', stagger=1.4)
+K(T('ab', T('remission', T('khujli'))) - 0.03, (T('answer') - 0.25) - 0.05, ['SO WHY DO', '*FLARES* HAPPEN?'], x=540, y=300, sizes=[96, 130], anim='slam', stagger=1.0)
+K((T('answer') - 0.25) - 0.03, T('triggers') - 0.05, ['THE ANSWER:'], x=540, y=330, sizes=[120], anim='rise')
+Bh(T('triggers') - 0.05, T('chaar', 85) - 0.05, 'TRIGGERS', size=230, color=R)
+K(T('aur', T('triggers')) - 0.03, T('chaar', 85) - 0.05, ['THE BIGGEST ONES ARE', '*IN YOUR HANDS*'], x=540, y=1180, sizes=[60, 90], anim='rise', stagger=0.6)
+K(T('chaar', 85) - 0.03, T('number') - 0.05, ['4 TRIGGERS.', 'PAY *ATTENTION*'], x=540, y=300, sizes=[120, 100], anim='slam', stagger=1.4)
 # ---------------- #1 stress: the stress-flare loop
 s0 = T('number') - 0.08; s1 = T('number', T('saalon')) - 0.08
 S.card(s0, s1)
