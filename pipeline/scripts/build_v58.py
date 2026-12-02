@@ -73,7 +73,6 @@ K(183.7, 185.75, ['VITAMIN *D*'], x=540, y=330, sizes=[150], anim='slam')
 K(185.8, 189.85, ['DEFICIENT?', '*TAKE A SUPPLEMENT*'], x=540, y=300, sizes=[110, 104], anim='rise', stagger=1.2)
 K(189.9, 193.15, ['LOW VITAMIN D', 'IS LINKED TO *PSORIASIS*'], x=540, y=300, sizes=[100, 84], anim='slam', stagger=0.9)
 # ---------------- step 5: doctor
-B(4779, 193.2, 196.1, off=1.0)
 K(193.2, 196.05, ['STEP 5', '*SEE A DOCTOR*'], x=540, y=300, sizes=[90, 130], anim='slam', stagger=0.6)
 K(196.1, 201.15, ['IS IT REALLY', '*PSORIASIS?*'], x=540, y=300, sizes=[100, 140], anim='rise', stagger=1.6)
 K(201.2, 205.85, ['AN *AUTOIMMUNE*', 'DISEASE'], x=540, y=300, sizes=[120, 110], anim='slam', stagger=0.6)

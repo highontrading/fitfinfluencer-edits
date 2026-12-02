@@ -46,3 +46,20 @@
 
 | Time in video | Asset | Licence | Source |
 |---|---|---|---|
+
+## 58_Psoriasis_5_Step_Plan_To_Calm_Your_Flares_Reel_Hindi.mp4
+
+| Time in video | Asset | Licence | Source |
+|---|---|---|---|
+| 83.2–86.2s | woman meditating with her dog in the sunset | Mixkit Free License | https://mixkit.co/free-stock-video/woman-meditating-with-her-dog-in-the-sunset-4800/ |
+| 86.2–90.2s | slowly walking down a path in a park | Mixkit Free License | https://mixkit.co/free-stock-video/slowly-walking-down-a-path-in-a-park-40656/ |
+| 103.6–105.4s | girl listens to music and dances happily | Mixkit Free License | https://mixkit.co/free-stock-video/girl-listens-to-music-and-dances-happily-4856/ |
+| 153.1–156.0s | a young woman applies skincare moisturizing cream on her face | Mixkit Free License | https://mixkit.co/free-stock-video/a-young-woman-applies-skincare-moisturizing-cream-on-her-face-50426/ |
+| 165.8–168.3s | the silhouette of a woman at sunrise | Mixkit Free License | https://mixkit.co/free-stock-video/the-silhouette-of-a-woman-at-sunrise-4397/ |
+
+## 59_Psoriasis_4_Myths_No_Fake_Cures_Reel_Hindi.mp4
+
+| Time in video | Asset | Licence | Source |
+|---|---|---|---|
+| 0.1–4.2s | medications piled up | Mixkit Free License | https://mixkit.co/free-stock-video/medications-piled-up-2856/ |
+| 30.7–36.9s | female scientist observing through a microscope | Mixkit Free License | https://mixkit.co/free-stock-video/female-scientist-observing-through-a-microscope-4773/ |
