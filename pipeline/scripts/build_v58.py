@@ -65,7 +65,7 @@ K(153.1, 155.95, ['STEP 4', '*MOISTURIZE DAILY*'], x=540, y=300, sizes=[90, 104]
 K(156.0, 161.35, ['DRY SKIN =', 'AN *INVITATION* TO FLARES'], x=540, y=300, sizes=[100, 84], anim='rise', stagger=2.2)
 K(161.4, 165.75, ['DRY SKIN CRACKS:', 'EASIER *KOEBNER EFFECT*'], x=540, y=300, sizes=[90, 84], anim='slam', stagger=1.4)
 B(4397, 165.8, 168.3, off=1.0)
-K(165.8, 168.25, ['SUNLIGHT', '*MATTERS*'], x=540, y=300, sizes=[120, 140], anim='slam', stagger=0.9)
+K(165.8, 168.25, ['SUNLIGHT', '*MATTERS*'], x=540, y=1060, sizes=[120, 140], anim='slam', stagger=0.9)
 S.add({'type': 'chips', 't0': 168.25, 't1': 183.65, 'y': 220, 'items': [
     {'t': 168.3, 'text': 'But *controlled*'}, {'t': 169.2, 'text': 'UV *slows* skin cell growth'}, {'t': 173.2, 'text': '*15-20 min* daily'},
     {'t': 176.4, 'text': '*Never burn*: Koebner effect'}]})
